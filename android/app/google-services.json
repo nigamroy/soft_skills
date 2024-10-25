@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "323121146164",
+    "project_id": "soft-skill-app-2c66a",
+    "storage_bucket": "soft-skill-app-2c66a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323121146164:android:01ee05a3318337cf865d61",
+        "android_client_info": {
+          "package_name": "com.example.soft_skills"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAW9CxT9cI93vJ_82dob2geYv4LvX4yHng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
